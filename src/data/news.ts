@@ -13,6 +13,44 @@ export interface NewsItem {
 
 export const newsItems: NewsItem[] = [
   {
+    id: '009',
+    title: 'WordPressの引っ越し便と無料チェックを開始しました',
+    slug: 'wordpress-hikkoshi-start',
+    publishDate: '2026-10-24',
+    category: 'お知らせ',
+    summary: 'WordPressのサイトを、パスワードを預からず・見た目そのままで、PHPを使わない静的サイトへ移すサービスと、URLを入れるだけの無料チェックを始めました。',
+    content: `
+# WordPressの引っ越し便と無料チェックを開始しました
+
+株式会社オサラロックは、WordPressで作られた会社・お店・個人のサイトやブログを、作り直さずに今の見た目のまま、PHPを使わない静的サイトへ移す「WordPressの引っ越し便」を開始しました。
+あわせて、URLを入れるだけでWordPressかどうか・外から見える版を確かめられる無料チェックを公開しました。
+
+## 背景
+
+2026年10月21日、PHPに深刻な脆弱性が2件公表されました。WordPressを更新しても直らず、PHP自体の更新が必要です。また、PHP 8.1以前はPHP公式の更新がすでに終わっており、PHP 8.2も2026年12月31日でサポートが終わります。
+
+会社案内やお店の紹介、もう更新しないブログなど、PHPやWordPressの機能をほとんど使っていないサイトは、HTMLだけの静的サイトにすることで、PHPの脆弱性の対象から外れます。当社でも、自社で運営するスタジオのサイトを同じ方法で静的サイトへ移しました。
+
+## 提供するもの
+
+- **WordPressの引っ越し便**(49,800円〜・税込):パスワードを預からず、会社のメールを止めず、5営業日でお届けします
+- **無料チェック**:公開されているトップページを1回読むだけで、ログインや中をさぐる通信はしません
+- **自分でできる引っ越しキット**(1,980円・税込)
+
+## 詳しくはこちら
+
+**案内ページ**: [WordPressの引っ越し便](https://wp-hikkoshi.ord-ress.workers.dev/)
+
+**無料チェック**: [URLを入れて確かめる](https://wp-hikkoshi.ord-ress.workers.dev/check/)
+
+**プレスリリース**: [PR TIMES](https://prtimes.jp/main/html/rd/p/000000006.000171152.html)
+
+*WordPressはWordPress Foundationの商標です。当社はWordPress Foundation・PHP Groupとは関係ありません。*
+    `,
+    isPublished: true,
+    tags: ['WordPress', 'PHP', '静的サイト', 'Webサイト事業'],
+  },
+  {
     id: '008',
     title: '町田にフォトスタジオTiarinaをオープンしました',
     slug: 'tiarina-machida-opening',

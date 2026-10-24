@@ -144,7 +144,7 @@ export const businessStats: BusinessStats = {
 };
 
 // 2026-09-15: 事業構成・運営室数は代表者確認。教材テーマは既存の公開教材に準拠。
-export const companyDescription = `オサラロックは、${businessStats.totalRooms}のレンタルスタジオ・レンタルスペース運営をはじめ、輸出事業・教育事業を展開しています。`;
+export const companyDescription = `オサラロックは、${businessStats.totalRooms}のレンタルスタジオ・レンタルスペース運営をはじめ、輸出事業・教育事業・Webサイト事業を展開しています。`;
 
 export const businesses = [
   {
@@ -164,5 +164,35 @@ export const businesses = [
     label: '03 / EDUCATION',
     name: '教育事業',
     description: 'レンタルスペース経営・輸出貿易・AI活用について、実践で得た知識を教材にまとめて提供しています。',
+  },
+  {
+    id: 'web',
+    label: '04 / WEB',
+    name: 'Webサイト事業',
+    description: 'WordPressとPHPのお困りごとをおまかせいただけます。見た目そのままで、PHPを使わないサイトへの引っ越しや、無料チェックなどのツールを提供しています。',
+  },
+];
+
+export const webServices = [
+  {
+    name: 'WordPressの引っ越し便',
+    price: '49,800円〜(税込)',
+    description: 'WordPressで作られた会社・お店・個人のサイトやブログを、作り直さずに今の見た目のまま、PHPを使わない静的サイトへ移します。パスワードはお預かりしません。5営業日でお届けします。',
+    href: 'https://wp-hikkoshi.ord-ress.workers.dev/',
+    linkLabel: '案内ページを見る',
+  },
+  {
+    name: '無料チェック',
+    price: '無料',
+    description: 'URLを入れるだけで、WordPressで動いているか、外から見えるWordPressとPHPの版を確かめられます。公開されているトップページを1回読むだけで、ログインはしません。',
+    href: 'https://wp-hikkoshi.ord-ress.workers.dev/check/',
+    linkLabel: '無料チェックを使う',
+  },
+  {
+    name: '自分でできる引っ越しキット',
+    price: '1,980円(税込)',
+    description: 'ご自身でPHPを使わないサイトへ移したい方向けの手順書です。AIに読ませて進められる形にまとめています。',
+    href: 'https://booth.pm/ja/items/9029611',
+    linkLabel: 'キットを見る',
   },
 ];

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: { absolute: '株式会社オサラロック | レンタルスペース・輸出・教育' },
   description: companyDescription,
   keywords:
-    'レンタルスペース,ダンススタジオ,レンタルスタジオ,DAYS,フォトスタジオ,推し活,コスプレ,生誕祭,パーティスペース,スタジオ運営,輸出事業,教育事業',
+    'レンタルスペース,ダンススタジオ,レンタルスタジオ,DAYS,フォトスタジオ,推し活,コスプレ,生誕祭,パーティスペース,スタジオ運営,輸出事業,教育事業,Webサイト事業,WordPress,PHP',
   alternates: {
     canonical: 'https://osara-rock.com',
   },
@@ -95,7 +95,7 @@ export default function HomePage() {
           </div>
           <div className="lg:pt-10">
             <p className="max-w-2xl text-pretty text-lg leading-9 text-neutral-700">
-              レンタルスタジオ・レンタルスペースの運営、海外への商品販売、実践に基づく教材の提供。
+              レンタルスタジオ・レンタルスペースの運営、海外への商品販売、実践に基づく教材の提供、Webサイトのお困りごとのサポート。
               それぞれの事業で、お客様の声に向き合いながら改善を重ねています。
             </p>
             <div className="mt-10 border-t border-primary/15">
