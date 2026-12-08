@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description: '株式会社オサラロックの特定商取引法に基づく表記。レンタルスタジオ・レンタルスペースのご利用料金のお支払いについて記載しています。',
 };
 
-// 2026-10-01 新設(Stripe・PayPayの審査条件)。DAYSの表記(days-studio.com/tokushoho.html)と内容をそろえる
+// 2026-10-01 新設(Stripe・PayPayの審査条件)。2026-12-08 代表者・所在地・電話は請求時開示に(大介さん指示)。DAYSの表記(days-studio.com/tokushoho.html)と内容をそろえる
 const rows: { label: string; value: React.ReactNode }[] = [
   { label: '販売業者', value: companyInfo.name },
-  { label: '代表者', value: '菊田 大介' },
-  { label: '所在地', value: `〒338-0002 ${companyInfo.address}` },
-  { label: '電話番号', value: companyInfo.phone },
+  { label: '代表者', value: '請求があれば遅滞なく開示します(メールまたはお問い合わせフォームからご請求ください。メールでお知らせします)' },
+  { label: '所在地', value: '請求があれば遅滞なく開示します(メールまたはお問い合わせフォームからご請求ください。メールでお知らせします)' },
+  { label: '電話番号', value: '請求があれば遅滞なく開示します(メールまたはお問い合わせフォームからご請求ください。メールでお知らせします)' },
   { label: 'メールアドレス', value: companyInfo.email },
   {
     label: 'サービスの内容',
