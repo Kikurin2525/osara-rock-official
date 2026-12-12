@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { ContactBand } from '@/components/layout/ContactBand';
 import { PageIntro } from '@/components/layout/PageIntro';
-import { businesses, businessStats, companyDescription, webServices } from '@/data/company';
+import { businesses, businessStats, companyDescription, educationApps, webServices } from '@/data/company';
 
 export const metadata: Metadata = {
   title: '事業紹介 | レンタルスペース・輸出・教育・Webサイト',
@@ -127,6 +127,28 @@ export default function ServicesPage() {
               <p className="eyebrow">{business.label}</p>
               <h2 className="mt-5 text-3xl font-bold text-primary">{business.name}</h2>
               <p className="mt-5 max-w-xl text-base leading-8 text-neutral-700">{business.description}</p>
+              {business.id === 'education' &&
+                educationApps.map((app) => (
+                  <div key={app.name} className="mt-8 max-w-xl border-t border-primary/15 pt-6">
+                    <p className="text-xs font-bold text-primary-muted">アプリ</p>
+                    <h3 className="mt-3 text-base font-bold text-primary">{app.name}</h3>
+                    <p className="mt-3 text-sm leading-7 text-neutral-600">{app.description}</p>
+                    <div className="mt-2 flex flex-col items-start">
+                      {app.links.map((link) => (
+                        <a
+                          key={link.href}
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary underline-offset-4 transition-colors hover:text-primary-muted hover:underline"
+                        >
+                          {link.label}
+                          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                ))}
             </article>
           ))}
         </div>

@@ -196,3 +196,15 @@ export const webServices = [
     linkLabel: 'キットを見る',
   },
 ];
+
+// 2026-12-12: 大介さん指示でアプリのダウンロードリンクを事業紹介(教育事業)に掲載。
+export const educationApps = [
+  {
+    name: 'ゲームで学ぶレンタルスペース経営',
+    description: 'レンタルスペース経営を、ジャンル選びから初期費用の回収まで6つの章で一通り体験できる学習用シミュレーションゲームです。無料でご利用いただけます。',
+    links: [
+      { label: 'App Storeでダウンロード(iPhone)', href: 'https://apps.apple.com/jp/app/id6810956661' },
+      { label: 'Web版で遊ぶ(PC・Android)', href: 'https://rental-space.net/game/' },
+    ],
+  },
+];
