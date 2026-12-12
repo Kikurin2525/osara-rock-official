@@ -4,7 +4,9 @@ import { notFound } from 'next/navigation';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import Image from 'next/image';
 import { ContactBand } from '@/components/layout/ContactBand';
+import { AppDownload, AppScreenshots } from '@/components/news/AppDownload';
 import { getNewsBySlug, getPublishedNews } from '@/data/news';
 
 interface Props {
@@ -35,6 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'article',
       publishedTime: news.publishDate,
       authors: ['株式会社オサラロック'],
+      ...(news.ogImage ? { images: [{ url: news.ogImage, width: 1200, height: 630 }] } : {}),
     },
   };
 }
@@ -80,6 +83,20 @@ export default async function NewsDetailPage({ params }: Props) {
           </div>
         </header>
 
+        {news.image && (
+          <div className="mx-auto max-w-4xl px-4 pt-10 sm:px-6 sm:pt-14 lg:px-8">
+            <Image
+              src={news.image}
+              alt={news.imageAlt ?? ''}
+              width={1200}
+              height={630}
+              priority
+              sizes="(max-width: 896px) 100vw, 896px"
+              className="h-auto w-full rounded-[1.6rem] border border-neutral-200"
+            />
+          </div>
+        )}
+
         <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
           <div className="editorial-prose text-base leading-8">
             <ReactMarkdown
@@ -111,6 +128,15 @@ export default async function NewsDetailPage({ params }: Props) {
               {articleBody}
             </ReactMarkdown>
           </div>
+
+          {news.app && (
+            <>
+              <div className="editorial-prose">
+                <AppScreenshots app={news.app} />
+              </div>
+              <AppDownload app={news.app} />
+            </>
+          )}
 
           {news.tags.length > 0 && (
             <footer className="mt-14 border-t border-primary/15 pt-6">

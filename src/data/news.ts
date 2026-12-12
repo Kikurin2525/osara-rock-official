@@ -1,3 +1,12 @@
+export interface NewsApp {
+  name: string;
+  icon: string;
+  appStoreUrl: string;
+  qr: string;
+  webUrl?: string;
+  screenshots: { src: string; alt: string }[];
+}
+
 export interface NewsItem {
   id: string;
   title: string;
@@ -7,6 +16,9 @@ export interface NewsItem {
   summary: string;
   content: string;
   image?: string;
+  imageAlt?: string;
+  ogImage?: string;
+  app?: NewsApp;
   isPublished: boolean;
   tags: string[];
 }
@@ -40,16 +52,26 @@ PC・Androidの方は、Web版でお楽しみいただけます。
 
 当社が23店舗を運営してきたノウハウをもとに作りました。教材を購入しなくても、最後まで遊べます。
 
-## ダウンロード
-
-**iPhone**: [App Storeでダウンロード](https://apps.apple.com/jp/app/id6810956661)
-
-**PC・Android**: [Web版で遊ぶ](https://rental-space.net/game/)
-
 *ゲーム内の数字は、ゲーム用に設定した仮の値です。実際の収益をお約束するものではありません。*
     `,
     isPublished: true,
     tags: ['アプリ', 'レンタルスペース経営', '教育事業'],
+    image: '/news/game-app/key-visual.webp',
+    imageAlt: 'ゲームで学ぶレンタルスペース経営のキービジュアル',
+    ogImage: '/news/game-app/og.jpg',
+    app: {
+      name: 'ゲームで学ぶレンタルスペース経営',
+      icon: '/news/game-app/icon.png',
+      appStoreUrl: 'https://apps.apple.com/jp/app/id6810956661',
+      qr: '/news/game-app/qr-app-store.png',
+      webUrl: 'https://rental-space.net/game/',
+      screenshots: [
+        { src: '/news/game-app/screen-genre.webp', alt: 'ジャンルを選ぶ画面' },
+        { src: '/news/game-app/screen-area.webp', alt: '全国のエリアを選ぶ画面' },
+        { src: '/news/game-app/screen-survey.webp', alt: '物件を内見して調べる画面' },
+        { src: '/news/game-app/screen-notes.webp', alt: '調べたことを記録する調査ノート' },
+      ],
+    },
   },
   {
     id: '009',
